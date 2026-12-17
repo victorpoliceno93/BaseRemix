@@ -1,0 +1,4 @@
+interface:
+  display_name: "BaseRemix"
+  short_description: "Extraia e salve a base de uma referência musical"
+  default_prompt: "Use a BaseRemix: tira a base dessa música e salva em WAV, pistas separadas e projeto Synkopa."
